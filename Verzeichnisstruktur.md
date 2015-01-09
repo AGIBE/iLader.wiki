@@ -1,0 +1,19 @@
+* **iLader**
+    * **iLader**
+        * \__init\__.py
+        * **functions**
+            * \__init\__.py
+            * function1.py
+            * function2.py
+            * template_function.py
+        * **helpers**
+            * \__init\__.py
+            * arcgis_loghandler.py
+        * **test**
+            * test_function1.py
+            * test_usecase1.py
+        * **usecases**
+            * \__init\__.py
+            * usecase1.py
+            * usecase2.py
+            * template_usecase.py
